@@ -1,0 +1,37 @@
+:root { font: 16px/1.45 Verdana, 'DejaVu Sans', sans-serif; background: #1f5c4a; color: #16302a; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, textarea { font: inherit; }
+.app { display: flex; flex-direction: column; max-width: 760px; height: 100vh; height: 100dvh; margin: 0 auto; background: #f1f6f3; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 24px; background: #f5d565; }
+h1 { margin: 0; font-size: 22px; }
+h2 { margin: 0 0 16px; font-size: 20px; }
+.center { margin: auto; }
+.gate { width: min(400px, 100%); margin: auto; padding: 24px; }
+.gate > p { margin: 0 0 28px; }
+label { display: block; margin-bottom: 14px; font-size: 14px; }
+input, textarea { display: block; width: 100%; margin-top: 4px; padding: 11px 14px; border: 1px solid #7e9c91; border-radius: 10px; background: #fff; color: inherit; font-size: 16px; }
+button { padding: 11px 18px; border: 0; border-radius: 10px; background: #1f5c4a; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.quiet { background: none; color: inherit; text-decoration: underline; }
+header .quiet { padding: 4px 0 4px 8px; }
+:focus-visible { outline: 3px solid #d08a00; outline-offset: 2px; }
+.error { margin: 12px 24px; padding: 10px 14px; border-radius: 10px; background: #ffdcd3; color: #7a2410; font-size: 14px; }
+form .error { margin: 0 0 14px; }
+.chat { display: flex; flex: 1; flex-direction: column; min-height: 0; }
+.state { margin: 0; padding: 8px 24px; background: #ffe9c9; font-size: 13px; }
+.state.online { background: #d5e9df; }
+ol { display: flex; flex: 1; flex-direction: column; gap: 10px; margin: 0; padding: 20px 24px; overflow-y: auto; list-style: none; }
+li { align-self: flex-start; max-width: 78%; padding: 9px 14px; border-radius: 4px 16px 16px; background: #fff; overflow-wrap: anywhere; }
+li b { display: block; color: #1f5c4a; font-size: 13px; }
+li time { margin-left: 10px; color: #59736a; font-size: 12px; }
+li.mine { align-self: flex-end; border-radius: 16px 4px 16px 16px; background: #cdeadd; }
+li.empty { align-self: center; margin: auto; background: none; }
+.chat form { display: flex; gap: 10px; padding: 14px 24px 20px; }
+.chat form input { flex: 1; min-width: 0; margin: 0; }
+@media (max-width: 480px) { header, .state, ol, .chat form { padding-left: 16px; padding-right: 16px; } }
+textarea { resize: vertical; }
+dialog { width: min(420px, calc(100vw - 32px)); padding: 28px; border: 0; border-radius: 16px; background: #f1f6f3; color: inherit; }
+dialog::backdrop { background: #0d2a21b3; }
+dialog h2 { margin-bottom: 4px; }
+dialog p { margin: 0 0 18px; color: #59736a; font-size: 14px; overflow-wrap: anywhere; }
